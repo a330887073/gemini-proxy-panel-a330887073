@@ -1,0 +1,21 @@
+# wrangler.toml
+name = "gemini-proxy-panel-a330887073"
+main = "src/index.ts"
+compatibility_date = "2025-03-27"
+compatibility_flags = ["nodejs_compat"]
+
+[assets]
+binding = "ASSETS"
+directory = "./public"
+
+[observability]
+enabled = true
+
+[[kv_namespaces]]
+binding = "GEMINI_KEYS_KV"
+id = "4f1050430f7443b4b79d134d04cb771b"
+
+[[kv_namespaces]]
+binding = "WORKER_CONFIG_KV"
+id = "af83dad962a44c0dad66aaeab713890f"
+
